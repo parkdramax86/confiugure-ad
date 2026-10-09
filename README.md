@@ -19,13 +19,13 @@ This tutorial outlines the implementation of on-premises Active Directory within
 
 <h2>Operating Systems Used </h2>
 
-- Windows Server 2025
+- Windows Server 2022
 - Windows 11
 
 <h2>High-Level Deployment and Configuration Steps</h2>
 
 - Create Resources
-- Ensure Connectivity between the client and Domain Controller
+- Ensure Connectivity between the client and the Domain Controller
 - Install Active Directory
 - Create an Admin and Normal User Account in AD
 - Join Client-1 to your domain (myadproject.com)
